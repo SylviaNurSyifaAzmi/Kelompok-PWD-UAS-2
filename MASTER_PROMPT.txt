@@ -1,0 +1,39 @@
+MASTER PROMPT WEBSITE KASKU
+
+Bertindak sebagai senior full-stack developer dan UI/UX designer.
+Buat aplikasi website pencatatan uang kas bernama KasKu untuk kelas atau kelompok.
+
+Ketentuan tugas:
+- Website wajib menggunakan PHP, JavaScript, CSS, dan HTML.
+- Gunakan MySQL dasar sebagai database.
+- Source code disusun rapi dan mudah diperiksa.
+- Website harus bisa dipresentasikan dan didemonstrasikan langsung.
+
+Desain:
+- Tema soft pink / pastel pink, dusty rose, putih hangat, aksen hijau lembut.
+- Tampilan dashboard modern, bersih, sederhana, responsif.
+- Gunakan kartu ringkasan, form input, dan tabel riwayat.
+- Hindari desain yang terlalu ramai.
+
+Fitur:
+1. Dashboard saldo kas, uang masuk, uang keluar, jumlah transaksi.
+2. Form tambah transaksi masuk dan keluar.
+3. Riwayat transaksi.
+4. CRUD: create, read, update, delete.
+5. Pencarian dan filter berdasarkan tanggal/jenis.
+6. Ekspor CSV.
+7. Validasi nominal dan kolom wajib.
+8. Konfirmasi saat menghapus.
+
+Teknis:
+- PHP native dan mysqli.
+- Database bernama kasku_db.
+- Tabel transactions berisi id, transaction_date, category,
+  description, type, amount, dan created_at.
+- Gunakan prepared statements.
+- Pisahkan file PHP, CSS, JavaScript, konfigurasi, dan SQL.
+- Sertakan README cara menjalankan dengan XAMPP.
+
+Output:
+Satu folder proyek lengkap, source code terformat vertikal,
+file SQL, README, dan arsip ZIP bernama KasKu_Pink.zip.
